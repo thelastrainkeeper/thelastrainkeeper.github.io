@@ -2,7 +2,7 @@
 
 # The Last Rainkeeper
 
-**[Download for Android](https://thelastrainkeeper.github.io/downloads/Rainkeeper-0.14.0.zip)** · [Download for Linux](https://thelastrainkeeper.github.io/downloads/Rainkeeper-Linux-0.14.0.tar.gz) · [Watch the 39-second trailer](https://thelastrainkeeper.github.io/media/trailer.mp4) · [Launch page](https://thelastrainkeeper.github.io/) · [Field guide](https://thelastrainkeeper.github.io/guide.html)
+**[Download for Android](https://thelastrainkeeper.github.io/downloads/Rainkeeper-0.15.0.zip)** · [Download for Linux](https://thelastrainkeeper.github.io/downloads/Rainkeeper-Linux-0.15.0.tar.gz) · [Watch the 39-second trailer](https://thelastrainkeeper.github.io/media/trailer.mp4) · [Launch page](https://thelastrainkeeper.github.io/) · [Field guide](https://thelastrainkeeper.github.io/guide.html)
 
 Grandma left Ari a silent bell and a note sewn into her hat. Now the ferry is stranded, the garden needs water and something is moving beneath the mill.
 
@@ -14,7 +14,7 @@ Grow provisions, follow Pip through four regions and restore the hidden springs 
 | **Face the Glass Heron** | **Restore the mill** |
 | ![Winged guardian](media/heron.webp) | ![Pipe puzzle](media/vault.webp) |
 
-## Android and Linux playtest · v0.14.0
+## Android and Linux playtest · v0.15.0
 
 **Stormwatch** adds 24 optional stages across four valleys. Follow lanterns, dash between strikes, carry a moving signal and choose gifts before each guardian fight. The camp ledger tracks 100 objectives and unlocks the harvest festival after the main ending. [Patrol guide](https://thelastrainkeeper.github.io/guide.html#stormwatch).
 
@@ -30,8 +30,8 @@ On Linux x86-64, extract the TAR.GZ and run `./Rainkeeper.x86_64`. The mobile bu
 
 Move with your left thumb. Tap Strike or Shoot for assisted attacks, drag to aim or hold Strike for a heavy swing. Dash through a hit to counter. Switch the journal guide to Trail for a marked route.
 
-[Release notes](https://github.com/thelastrainkeeper/thelastrainkeeper.github.io/releases/tag/rainkeeper-v0.14.0) · [Installation help](https://thelastrainkeeper.github.io/guide.html#help) · [Report a bug](https://github.com/akroy47/Chatgpt/issues/new) · [Privacy](https://thelastrainkeeper.github.io/privacy.html) · [Credits](https://thelastrainkeeper.github.io/guide.html#credits)
+[Release notes](https://github.com/thelastrainkeeper/thelastrainkeeper.github.io/releases/tag/rainkeeper-v0.15.0) · [Installation help](https://thelastrainkeeper.github.io/guide.html#help) · [Report a bug](https://github.com/akroy47/Chatgpt/issues/new) · [Privacy](https://thelastrainkeeper.github.io/privacy.html) · [Credits](https://thelastrainkeeper.github.io/guide.html#credits)
 
 ## Repository
 
-This repository hosts the launch site, trailer, screenshots and signed Android package and Linux build. GitHub Pages serves the root of main. For a local preview run `python3 -m http.server 8000` and open http://localhost:8000/. To verify both files after extraction, run `sha256sum -c --ignore-missing SHA256SUMS-0.14.0` in downloads.
+This repository hosts the launch site, trailer, screenshots and signed Android package and Linux build. GitHub Pages serves the root of main. For a local preview run `python3 -m http.server 8000` and open http://localhost:8000/. To verify both files after extraction, run `sha256sum -c --ignore-missing SHA256SUMS-0.15.0` in downloads.
